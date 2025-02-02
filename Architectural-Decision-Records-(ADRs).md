@@ -55,7 +55,7 @@ By adopting ADRs, we aim to improve our architectural decision-making process, m
 ---
 
 # Current ADR List
-1. [ADR-0001: Design of the Environment Submission and Testing System](./ADR-0001_environment_submission_and_testing_system_design)
+1. [ADR-0001: Design of the Environment Submission and Testing System](https://pszjmb1.github.io/llm-play/adrs/ADR-0001)
 
 ---
 
