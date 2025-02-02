@@ -46,7 +46,7 @@ Join our global community of AI enthusiasts:
 - **Voting and Feedback:** Influence platform development through community voting.
 
 ## Roadmap
-Our [Roadmap](https://pszjmb1.github.io/llm-play/ROADMAP.md) outlines both short-term and long-term goals for LLM-Play:
+Our [Roadmap](https://pszjmb1.github.io/llm-play/ROADMAP) outlines both short-term and long-term goals for LLM-Play:
 
 - **Short-Term Goals:** UI enhancements, LLM API integrations, and community voting features.
 - **Long-Term Goals:** Multi-agent RL support, advanced analytics dashboards, and gamification of contributions.
