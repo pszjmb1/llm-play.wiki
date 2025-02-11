@@ -33,11 +33,13 @@ We use **Architectural Decision Records (ADRs)** to document significant technic
 - **Creating ADRs:** Follow the [ADR Template](./Architectural-Decision-Records#adr-template) to document new decisions.
 
 ## [Technical Documentation](#)
-This Wiki will house in-depth technical details covering topics such as:
+This Wiki should be used sparingly, just as a high-level index to the real [docs](https://github.com/pszjmb1/llm-play/tree/main/docs) which cover:
 - **API Integration:** How to integrate new LLM APIs.
 - **Database Schema:** Database table structures and relationships.
 - **Edge computing and middlewear:** The APIs that we can serve.
 - **Environment Submission:** Guidelines for contributing RL environments.
+
+The real docs are served as [Github Pages](https://pszjmb1.github.io/llm-play/). These are [Jekyll](https://jekyllrb.com/) formatted files which can be served locally too using `bundle exec jekyll serve` from within the local `llm-play/docs` folder.
 
 ## Community Engagement
 Join our global community of AI enthusiasts:
